@@ -6,3 +6,7 @@
 	path = wrestling/aswf
 	url = git@github.com:pixiekat/aswf-wrestling-docs.git
 	branch = main
+[submodule "networks/pulse-tv"]
+	path = networks/pulse-tv
+	url = git@github.com:pixiekat/pulse-tv.git
+	branch = main
